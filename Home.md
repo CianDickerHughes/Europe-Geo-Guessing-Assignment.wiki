@@ -35,8 +35,7 @@ cmd - ionic serve
 Android Emulator
 To run the app in the Android emulator (requires Android Studio and open the EuropeGeoGuessing directory), use the following command
 cmd - npx cap run android
-![image](https://github.com/CianDickerHughes/Europe-Geo-Guessing-Assignment/assets/127740176/b4707944-1e89-4e91-af41-744f8cff3c8b)
-
+![image](https://github.com/CianDickerHughes/Europe-Geo-Guessing-Assignment/assets/127740176/16f161b0-869d-4aaf-bf70-43fd508e039c)
 
 Building for Production
 To build the app for production, run:
