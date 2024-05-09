@@ -19,7 +19,7 @@ Follow these steps to install and run the app:
 1. Clone the Repository: Clone our repository to your local machine.
 cmd - git clone https://github.com/CianDickerHughes/Europe-Geo-Guessing-Assignment.git
 2. Navigate to the App Directory: Change into the directory of the cloned repository.
-cmd - cd EuropeGeoGuessing
+cmd - cd Europe-Geo-Guessing-Assignment
 3. Install Dependencies: Run the following command to install all the necessary dependencies.
 cmd - npm install
 
