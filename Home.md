@@ -2,7 +2,7 @@
 
 Getting Started with Europe-Geo-Guessing Ionic (7.2) App
 
-Welcome to the guide on how to run our Ionic app! This wiki will provide you with step-by-step instructions on setting up and running the app locally on your machine. Let's get started!
+Welcome to the guide on how to run Europe-Geo-Guessing Ionic app! This wiki will provide you with step-by-step instructions on setting up and running the app locally on your machine. Let's get started!
 
 ## Prerequisites
 Before you begin, ensure you have the following installed on your machine:
