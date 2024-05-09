@@ -10,7 +10,7 @@ Before you begin, ensure you have the following installed on your machine:
 1. Node.js: Install [Node.js](https://nodejs.org/).
 2. npm (Node Package Manager): npm comes with Node.js, but you may need to update it. You can do this by running:
 cmd - npm install -g npm@latest
-Ionic CLI: Install Ionic CLI globally by running:
+3. Ionic CLI: Install Ionic CLI globally by running:
 cmd - npm install -g @ionic/cli
 
 ### Installation
@@ -29,10 +29,14 @@ Once you have installed the dependencies, you can run the app. There are differe
 Web Browser
 To run the app in your web browser, use the following command:
 cmd - ionic serve
+![image](https://github.com/CianDickerHughes/Europe-Geo-Guessing-Assignment/assets/127740176/67496371-e038-45b5-af37-323bcb2c2750)
+
 
 Android Emulator
 To run the app in the Android emulator (requires Android Studio and open the EuropeGeoGuessing directory), use the following command
 cmd - npx cap run android
+![image](https://github.com/CianDickerHughes/Europe-Geo-Guessing-Assignment/assets/127740176/b4707944-1e89-4e91-af41-744f8cff3c8b)
+
 
 Building for Production
 To build the app for production, run:
