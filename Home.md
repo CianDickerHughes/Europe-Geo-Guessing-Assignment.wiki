@@ -32,7 +32,7 @@ To run the app in your web browser, use the following command:
 ![image](https://github.com/CianDickerHughes/Europe-Geo-Guessing-Assignment/assets/127740176/67496371-e038-45b5-af37-323bcb2c2750)
 
 ### Android Emulator
-To run the app in the Android emulator (requires Android Studio and open the EuropeGeoGuessing directory), use the following command
+To run the app in the Android emulator (requires Android Studio), use the following command
 * cmd - ionic capacitor run android
 ![image](https://github.com/CianDickerHughes/Europe-Geo-Guessing-Assignment/assets/127740176/16f161b0-869d-4aaf-bf70-43fd508e039c)
 
